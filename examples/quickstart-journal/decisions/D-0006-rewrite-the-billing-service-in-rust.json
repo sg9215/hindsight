@@ -1,0 +1,34 @@
+{
+  "chosen": null,
+  "confidence": 0.9,
+  "consequences": [],
+  "context": "Billing p99 latency is 180ms in Python; the CEO read a Rust blog post and wants a rewrite.",
+  "decided_at": "2026-09-02",
+  "decided_by": "human:ceo",
+  "decision": "Rewrite billing in Rust for latency.",
+  "domain": "platform",
+  "expected": "p99 under 40ms within 60 days of cutover",
+  "horizon_days": 60,
+  "id": "D-0006",
+  "options": [
+    {
+      "cons": "3-4 months, zero team Rust, revenue-critical path",
+      "name": "rewrite in Rust",
+      "pros": "p99 under 40ms (claimed)"
+    },
+    {
+      "cons": "modest gains",
+      "name": "optimize the Python hot path",
+      "pros": "days not months, team expertise"
+    }
+  ],
+  "review_due": null,
+  "reviews": [],
+  "schema": "hindsight/1",
+  "slug": "rewrite-the-billing-service-in-rust",
+  "status": "rejected",
+  "superseded_by": null,
+  "supersedes": null,
+  "tags": [],
+  "title": "Rewrite the billing service in Rust"
+}
