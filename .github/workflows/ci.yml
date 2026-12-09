@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Engine selfcheck
+        run: python3 hindsight.py --version
+      - name: Unit and adversarial tests
+        run: |
+          cd tests
+          python3 -m unittest discover -v
+
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Committed outputs regenerate byte-for-byte
+        run: bash examples/replay.sh
+      - name: Journal rebuilds byte-for-byte from the build script
+        run: |
+          cp -r examples/quickstart-journal /tmp/journal-committed
+          bash examples/make-examples.sh > /dev/null
+          diff -r /tmp/journal-committed examples/quickstart-journal
+          echo "rebuild: byte-identical"
+      - name: Validate (warnings may evolve with the calendar; errors may not)
+        run: python3 hindsight.py --journal examples/quickstart-journal validate
