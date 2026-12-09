@@ -1,0 +1,34 @@
+{
+  "chosen": "hire senior devops",
+  "confidence": 0.75,
+  "consequences": [],
+  "context": "On-call load is 38 pages per week carried by two engineers part-time. Hiring cost versus burn; decision meeting is 2026-12-12.",
+  "decided_at": "2026-12-07",
+  "decided_by": "human:maya",
+  "decision": "Hire one senior DevOps engineer who owns the platform.",
+  "domain": "hiring",
+  "expected": "Weekly pages drop below 15 within 90 days of the hire starting",
+  "horizon_days": 90,
+  "id": "D-0005",
+  "options": [
+    {
+      "cons": "one more senior salary, 6-10 week search",
+      "name": "hire senior devops",
+      "pros": "on-call relief, one owner of infra"
+    },
+    {
+      "cons": "vendor costs, less control, lock-in",
+      "name": "managed everything",
+      "pros": "no hire, fast setup"
+    }
+  ],
+  "review_due": null,
+  "reviews": [],
+  "schema": "hindsight/1",
+  "slug": "hire-a-senior-devops-engineer-before-scaling-further",
+  "status": "proposed",
+  "superseded_by": null,
+  "supersedes": null,
+  "tags": [],
+  "title": "Hire a senior DevOps engineer before scaling further"
+}

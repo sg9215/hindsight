@@ -1,0 +1,47 @@
+{
+  "chosen": "flat per workspace",
+  "confidence": 0.7,
+  "consequences": [],
+  "context": "V1 pricing was per-seat; 31% of support tickets are seat-count disputes. Two competitors moved to flat per-workspace this year.",
+  "decided_at": "2026-08-24",
+  "decided_by": "team",
+  "decision": "Flat 49 USD per workspace per month, unlimited seats.",
+  "domain": "pricing",
+  "expected": "Seat-dispute tickets drop below 5% of volume within 120 days, without ARPU falling more than 10%",
+  "horizon_days": 120,
+  "id": "D-0002",
+  "options": [
+    {
+      "cons": "power users exploit it, ARPU risk",
+      "name": "flat per workspace",
+      "pros": "simple story, kills seat disputes"
+    },
+    {
+      "cons": "ticket burden, admin friction",
+      "name": "per seat",
+      "pros": "aligns cost to value"
+    },
+    {
+      "cons": "needs metering infrastructure we lack",
+      "name": "usage-based",
+      "pros": "scales with value"
+    }
+  ],
+  "review_due": "2026-12-22",
+  "reviews": [
+    {
+      "evidence": "Support export 2026-08-25 to 2026-12-05: dispute tickets fell to 4.1% of volume (target met) but ARPU fell 22% - flat 49 replaced a 3-seat average of 147. Two of the top ten accounts added 40+ seats at no extra cost within six weeks.",
+      "notes": null,
+      "reviewed_at": "2026-12-05",
+      "reviewed_by": "human:maya",
+      "verdict": "refuted"
+    }
+  ],
+  "schema": "hindsight/1",
+  "slug": "price-the-product-flat-per-workspace",
+  "status": "accepted",
+  "superseded_by": null,
+  "supersedes": null,
+  "tags": [],
+  "title": "Price the product flat per workspace"
+}

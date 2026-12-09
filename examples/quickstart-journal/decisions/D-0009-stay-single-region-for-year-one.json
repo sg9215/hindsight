@@ -1,0 +1,34 @@
+{
+  "chosen": "single region",
+  "confidence": 0.65,
+  "consequences": [],
+  "context": "EU customers ask about data residency; multi-region doubles infra and operations.",
+  "decided_at": "2026-12-01",
+  "decided_by": "team",
+  "decision": "Single region (eu-central) for year one; revisit at 5k paying workspaces.",
+  "domain": "infra",
+  "expected": "Fewer than 5% of won deals blocked on data residency before the revisit date",
+  "horizon_days": 365,
+  "id": "D-0009",
+  "options": [
+    {
+      "cons": "residency objections, one blast radius",
+      "name": "single region",
+      "pros": "half the cost, simpler failover"
+    },
+    {
+      "cons": "2x cost, 2x ops, new failure modes",
+      "name": "multi-region",
+      "pros": "residency solved, durability"
+    }
+  ],
+  "review_due": "2027-12-01",
+  "reviews": [],
+  "schema": "hindsight/1",
+  "slug": "stay-single-region-for-year-one",
+  "status": "accepted",
+  "superseded_by": null,
+  "supersedes": null,
+  "tags": [],
+  "title": "Stay single-region for year one"
+}
