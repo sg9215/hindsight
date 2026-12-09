@@ -1,0 +1,42 @@
+{
+  "chosen": "fixes-only releases",
+  "confidence": 0.55,
+  "consequences": [],
+  "context": "Two hotfixes shipped with 'small' features and caused rollback IN-129.",
+  "decided_at": "2026-08-30",
+  "decided_by": "team",
+  "decision": "Bug-fix releases carry fixes only; features wait for the train.",
+  "domain": "process",
+  "expected": "Zero rollback-causing releases over 90 days",
+  "horizon_days": 90,
+  "id": "D-0010",
+  "options": [
+    {
+      "cons": "product pressure on hot windows",
+      "name": "fixes-only releases",
+      "pros": "rollback-safe, boring"
+    },
+    {
+      "cons": "proven rollback risk (IN-129)",
+      "name": "mixed releases",
+      "pros": "fast satisfaction"
+    }
+  ],
+  "review_due": "2026-11-28",
+  "reviews": [
+    {
+      "evidence": "Release log 2026-08-31 to 2026-11-28: 11 bug-fix releases, 0 rollbacks. The one flagged urgent-feature request was moved to the train (slipped 4 days, no incident).",
+      "notes": null,
+      "reviewed_at": "2026-11-28",
+      "reviewed_by": "human:raj",
+      "verdict": "confirmed"
+    }
+  ],
+  "schema": "hindsight/1",
+  "slug": "no-feature-work-inside-bug-fix-releases",
+  "status": "accepted",
+  "superseded_by": null,
+  "supersedes": null,
+  "tags": [],
+  "title": "No feature work inside bug-fix releases"
+}
