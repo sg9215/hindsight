@@ -1,0 +1,34 @@
+{
+  "schema": "hindsight/1",
+  "id": "D-0000",
+  "slug": "change-me",
+  "title": "One line: what was decided",
+  "status": "proposed",
+  "domain": "e.g. database",
+  "decision": "The choice taken, one sentence",
+  "context": "Why this decision was needed. Facts, constraints, trade-offs.\nKeep it short but complete enough to judge later.",
+  "options": [
+    {
+      "name": "option A",
+      "pros": "...",
+      "cons": "..."
+    },
+    {
+      "name": "option B",
+      "pros": "...",
+      "cons": "..."
+    }
+  ],
+  "chosen": "option A",
+  "confidence": 0.7,
+  "expected": "A falsifiable statement: what will be observably true or false by the horizon",
+  "horizon_days": 90,
+  "decided_by": "human:yourname",
+  "decided_at": "2026-01-01",
+  "supersedes": null,
+  "superseded_by": null,
+  "consequences": [],
+  "tags": [],
+  "review_due": null,
+  "reviews": []
+}
