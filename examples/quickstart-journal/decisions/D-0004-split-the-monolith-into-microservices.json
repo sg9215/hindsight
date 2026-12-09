@@ -1,0 +1,42 @@
+{
+  "chosen": "full microservice split",
+  "confidence": 0.75,
+  "consequences": [],
+  "context": "The deploy queue is the bottleneck: one team's failing test blocks everyone. Management pushed for a full split; two seniors argued for modules first.",
+  "decided_at": "2026-06-15",
+  "decided_by": "team",
+  "decision": "Full split into nine services along team lines.",
+  "domain": "architecture",
+  "expected": "Deploy lead time (merge to prod) drops below 30 minutes within 120 days of the split",
+  "horizon_days": 120,
+  "id": "D-0004",
+  "options": [
+    {
+      "cons": "9x infra, distributed debugging, platform hiring",
+      "name": "full microservice split",
+      "pros": "independent deploys"
+    },
+    {
+      "cons": "queue stays shared until discipline lands",
+      "name": "modular monolith first",
+      "pros": "clear seams, single deploy"
+    }
+  ],
+  "review_due": "2026-10-13",
+  "reviews": [
+    {
+      "evidence": "Deploy metrics 2026-06-16 to 2026-12-01: median lead time went from 47min to 3h10m. CI wall-clock tripled; cross-service debugging ate two incident postmortems (IN-131, IN-137). The queue moved; the wait got longer.",
+      "notes": null,
+      "reviewed_at": "2026-12-03",
+      "reviewed_by": "team",
+      "verdict": "refuted"
+    }
+  ],
+  "schema": "hindsight/1",
+  "slug": "split-the-monolith-into-microservices",
+  "status": "superseded",
+  "superseded_by": "D-0007",
+  "supersedes": null,
+  "tags": [],
+  "title": "Split the monolith into microservices"
+}
