@@ -1,0 +1,42 @@
+{
+  "chosen": "launch without SSO",
+  "confidence": 0.6,
+  "consequences": [],
+  "context": "The enterprise pilot requires SSO by contract; building it now means missing the November launch window.",
+  "decided_at": "2026-10-01",
+  "decided_by": "human:raj",
+  "decision": "Launch in November without SSO; ship SSO in Q1.",
+  "domain": "security",
+  "expected": "Fewer than 20% of pilot accounts require SSO before it ships in Q1",
+  "horizon_days": 60,
+  "id": "D-0003",
+  "options": [
+    {
+      "cons": "contract risk, enterprise deals slip",
+      "name": "launch without SSO",
+      "pros": "hits the window, pilot feedback early"
+    },
+    {
+      "cons": "loses launch momentum and the press slot",
+      "name": "delay to Q1",
+      "pros": "contract compliant"
+    }
+  ],
+  "review_due": "2026-11-30",
+  "reviews": [
+    {
+      "evidence": "Pilot check-in at day 30: 3 of 11 accounts asked for SSO status (27%), but two are the contracted enterprise ones. Q1 SSO build starts next week; verdict needs the full horizon.",
+      "notes": null,
+      "reviewed_at": "2026-12-01",
+      "reviewed_by": "human:maya",
+      "verdict": "inconclusive"
+    }
+  ],
+  "schema": "hindsight/1",
+  "slug": "ship-v2-launch-without-sso",
+  "status": "accepted",
+  "superseded_by": null,
+  "supersedes": null,
+  "tags": [],
+  "title": "Ship v2 launch without SSO"
+}
