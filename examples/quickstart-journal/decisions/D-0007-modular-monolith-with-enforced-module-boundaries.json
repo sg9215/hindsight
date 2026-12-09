@@ -1,0 +1,42 @@
+{
+  "chosen": "modular monolith",
+  "confidence": 0.8,
+  "consequences": [],
+  "context": "After ten weeks of the microservice split, deploys got slower, not faster. Consolidating to one deployable with enforced seams.",
+  "decided_at": "2026-09-20",
+  "decided_by": "team",
+  "decision": "Consolidate to a modular monolith; module ownership plus CI gates per module.",
+  "domain": "architecture",
+  "expected": "Deploy lead time back under 30 minutes within 90 days, with module-boundary CI gates green",
+  "horizon_days": 90,
+  "id": "D-0007",
+  "options": [
+    {
+      "cons": "boundaries decay without enforcement",
+      "name": "modular monolith",
+      "pros": "single deploy, fast CI, clear seams"
+    },
+    {
+      "cons": "costs proven worse (IN-131, IN-137)",
+      "name": "keep microservices",
+      "pros": "already split"
+    }
+  ],
+  "review_due": "2026-12-19",
+  "reviews": [
+    {
+      "evidence": "Deploy metrics 2026-09-21 to 2026-12-06: median lead time 22min, p90 29min; boundary-gate violations blocked twice, both module-internal fixes. IN-131-class cross-service debugging never recurred.",
+      "notes": null,
+      "reviewed_at": "2026-12-06",
+      "reviewed_by": "team",
+      "verdict": "confirmed"
+    }
+  ],
+  "schema": "hindsight/1",
+  "slug": "modular-monolith-with-enforced-module-boundaries",
+  "status": "accepted",
+  "superseded_by": null,
+  "supersedes": "D-0004",
+  "tags": [],
+  "title": "Modular monolith with enforced module boundaries"
+}
